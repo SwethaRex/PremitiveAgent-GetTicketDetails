@@ -1,0 +1,32 @@
+# --- Environment variables ---
+.env
+
+# --- Python cache ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Virtual environment ---
+venv/
+.venv/
+env/
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
+
+# --- Temporary files ---
+*.tmp
+*.swp
+
+# --- API keys / secrets (extra safety) ---
+*.key
+*.pem
